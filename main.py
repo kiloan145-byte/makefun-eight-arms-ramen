@@ -1,23 +1,19 @@
 #!/usr/bin/env python3
-"""Eight Arms, One Ramen Pot -- picture entry.
+"""Quality Control -- picture entry for "Eight Arms, One Ramen Pot".
 
-Writes the Muse Image 2 artwork (entry.png, 1024x1024, 465608 bytes)
+Writes the Muse Image 2 artwork (entry.png, 1024x1024, 634801 bytes)
 to $MAKEFUN_OUTPUT_DIR/entry.png, defaulting to /output/entry.png.
 
-The picture: one big central octopus chef, red headband tied askew,
-calm focused face in the middle of counter chaos. Each of the eight
-arms has exactly one clear job, readable at thumbnail size:
+The gag: an octopus chef in a red headband proudly serves ramen at a
+warm storybook counter -- while, with another of its eight arms, it
+quietly lifts one very long noodle straight out of the small, startled
+customer's bowl and slurps it into its own mouth. Service with a smile,
+and a little quality control on the side: the chef simply has to taste
+what it serves, even if the portion shrinks before the customer notices.
 
-  1. lifts a tangle of noodles high with chopsticks,
-  2. pours broth from a ladle into a bowl,
-  3. places a halved soft egg on the noodles,
-  4. serves a finished bowl to the customer at the counter,
-  5. holds a big sheet of nori,
-  6. holds a plate of chashu slices,
-  7. wipes a spill with a checked cloth,
-  8. gives a cheerful thumbs-up.
-
-Warm kitchen light glows over the steaming pot. No text or lettering
+The single-frame contradiction reads at thumbnail size: polite serving
+in front, sneaky noodle theft behind it, and the customer's shocked
+face as the punchline. Warm storybook light, no text or lettering
 anywhere in the artwork. Standard library only; the shipped PNG is
 validated (signature, dimensions, size) before it is written out, so
 a corrupted or oversized asset fails loudly instead of at the gate.
@@ -31,6 +27,7 @@ PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
+# Quality control: the chef tastes it first -- we validate it first.
 SOURCE_NAME = "entry.png"
 OUTPUT_NAME = "entry.png"
 
